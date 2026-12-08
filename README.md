@@ -4,7 +4,7 @@
 **Code Apogée :** 20227276 _23009441 
 **Groupe :** G3-Fin3 — S7 FIN  
 **Établissement :** ENCG Settat  
-**Module :** BD & DS — Science des données appliquée à la finance
+**Module :** BD & DS 
 
 ## 1. Présentation et objectif
 
