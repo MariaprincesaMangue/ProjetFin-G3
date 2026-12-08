@@ -1,10 +1,9 @@
  F3 — Prévision de l’inflation américaine à 12 mois
 
-**Auteur :** Toure Adja Myriam  et Edjang Alene Maria Princesa
-**Code Apogée :** 20227276 _23009441 
-**Groupe :** G3-Fin3 — S7 FIN  
-**Établissement :** ENCG Settat  
-**Module :** BD & DS 
+**AuteurS :** Toure Adja Myriam (20227276)   
+ Edjang Alene Maria Princesa(23009441 )
+**Groupe :** G3-Fin— S7  
+ 
 
 ## 1. Présentation et objectif
 
